@@ -1,0 +1,7 @@
+{
+  "name": "Voice RAG Chat",
+  "description": "A voice-enabled chat interface connecting to a custom FastAPI RAG backend.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

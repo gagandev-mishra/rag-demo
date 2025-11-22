@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+langchain
+langchain-community
+langchain-openai
+azure-core
+azure-identity
+azure-ai-openai
+faiss-cpu
+python-multipart
+pydantic
+requests
+pypdf
